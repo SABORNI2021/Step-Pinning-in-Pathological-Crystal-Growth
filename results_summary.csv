@@ -1,0 +1,72 @@
+part,quantity,value,unit_or_note
+analytical,critical coverage,0.3906,-
+analytical,"arrest concentration, weak",16.03,uM
+analytical,"half-speed concentration, weak, CV law",7.04,uM
+analytical,"half-speed concentration, weak, linear law",2.706,uM
+"uncertainty (assumed 10 % alpha, 20 % K)","arrest concentration, weak, 2.5 %",7.959,uM
+"uncertainty (assumed 10 % alpha, 20 % K)","arrest concentration, weak, median",16.13,uM
+"uncertainty (assumed 10 % alpha, 20 % K)","arrest concentration, weak, 97.5 %",37.42,uM
+analytical,"arrest concentration, strong",2.564,uM
+analytical,"half-speed concentration, strong, CV law",1.126,uM
+analytical,"half-speed concentration, strong, linear law",0.4329,uM
+"uncertainty (assumed 10 % alpha, 20 % K)","arrest concentration, strong, 2.5 %",1.273,uM
+"uncertainty (assumed 10 % alpha, 20 % K)","arrest concentration, strong, median",2.58,uM
+"uncertainty (assumed 10 % alpha, 20 % K)","arrest concentration, strong, 97.5 %",5.987,uM
+analytical,elasticity of arrest concentration to alpha,-3.282,-
+facets,growth-rate ratio B/A at 0.5 uM,1.289,-
+facets,growth-rate ratio B/A at 1 uM,1.553,-
+facets,growth-rate ratio B/A at 2 uM,2.721,-
+facets,growth-rate ratio B/A at 2.5 uM,8.187,-
+hematin,2 r_c for edge energy 18 mJ/m2,11.06,nm
+hematin,2 r_c for edge energy 23 mJ/m2,14.14,nm
+hematin,2 r_c for edge energy 28 mJ/m2,17.21,nm
+KMC,"clean step speed, ln S = 0.2",0.0651,sites/time
+KMC,"clean step speed, ln S = 0.3",0.1067,sites/time
+KMC,"clean step speed, ln S = 0.4",0.1571,sites/time
+KMC,"clean step speed, ln S = 0.5",0.2148,sites/time
+KMC,"arrest coverage / CV, ln S = 0.2",5.454,95 % interval 4.88-6.00
+KMC,"arrest coverage, ln S = 0.2",0.01827,"CV 0.0034, energy limit 0.0244"
+KMC,"arrest coverage / CV, ln S = 0.3",3.592,95 % interval 3.36-3.70
+KMC,"arrest coverage, ln S = 0.3",0.02708,"CV 0.0075, energy limit 0.0361"
+KMC,"arrest coverage / CV, ln S = 0.4",2.499,95 % interval 2.46-2.64
+KMC,"arrest coverage, ln S = 0.4",0.03349,"CV 0.0134, energy limit 0.0476"
+KMC,"arrest coverage / CV, ln S = 0.5",2.282,95 % interval 2.24-2.33
+KMC,"arrest coverage, ln S = 0.5",0.04779,"CV 0.0209, energy limit 0.0588"
+KMC,exponent of arrest coverage vs ln S (CV: 2),1.007,95 % interval 0.91-1.14
+KMC,"smallest passable spacing, ln S = 0.2 (2 r_c = 17.3)",9,sites
+KMC,"smallest passable spacing, ln S = 0.3 (2 r_c = 11.5)",7,sites
+KMC,"smallest passable spacing, ln S = 0.4 (2 r_c = 8.6)",6,sites
+KMC,"smallest passable spacing, ln S = 0.5 (2 r_c = 6.9)",5,sites
+KMC residence,"v/v0 at 2 x theta_CV, residence 0.01",0.9373,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 0.03",0.9088,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 0.1",0.8654,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 0.3",0.789,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 1.0",0.6713,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 3.0",0.5519,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 10.0",0.441,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 30.0",0.3885,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 100.0",0.3723,-
+KMC residence,"v/v0 at 2 x theta_CV, residence 300.0",0.3493,-
+KMC residence,"v/v0 at 2 x theta_CV, residence inf",0.3328,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 0.01",0.8678,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 0.03",0.8348,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 0.1",0.8017,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 0.3",0.6727,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 1.0",0.5025,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 3.0",0.3304,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 10.0",0.1775,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 30.0",0.1097,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 100.0",0.04757,-
+KMC residence,"v/v0 at 4 x theta_CV, residence 300.0",0.03697,-
+KMC residence,"v/v0 at 4 x theta_CV, residence inf",0.02318,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 0.01",0.7613,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 0.03",0.7357,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 0.1",0.6905,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 0.3",0.5672,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 1.0",0.3702,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 3.0",0.1961,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 10.0",0.08094,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 30.0",0.0359,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 100.0",0.01386,-
+KMC residence,"v/v0 at 7 x theta_CV, residence 300.0",0.00556,-
+KMC residence,"v/v0 at 7 x theta_CV, residence inf",0.001753,-
